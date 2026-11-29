@@ -2,8 +2,8 @@
   srcname: pikpaktui-bin
   binname: pikpaktui-bin
   visiblename: pikpaktui-bin
-  version: 0.0.66
-  origversion: 0.0.66-1
+  version: 0.0.68
+  origversion: 0.0.68-1
   status: newest
   summary: TUI and CLI client for PikPak cloud storage
   maintainers:
