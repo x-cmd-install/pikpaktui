@@ -48,12 +48,12 @@ Total: **46,937** lines of code across **101** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 5 | 1 | 0 | 0 | 0 | 14 |
-| last60d | 2026-10-02 | 8 | 2 | 0 | 0 | 0 | 25 |
-| 90d | 2026-09-02 | 8 | 2 | 1 | 1 | 1 | 25 |
-| last180d | 2026-06-04 | 10 | 2 | 1 | 4 | 3 | 64 |
-| 360d | 2025-12-06 | 66 | 2 | 1 | 7 | 3 | 321 |
-| last720d | 2024-12-11 | 66 | 2 | 1 | 7 | 3 | 322 |
+| 30d | 2026-11-02 | 5 | 1 | 0 | 0 | 0 | 14 |
+| last60d | 2026-10-03 | 8 | 2 | 0 | 0 | 0 | 25 |
+| 90d | 2026-09-03 | 8 | 2 | 1 | 1 | 1 | 25 |
+| last180d | 2026-06-05 | 10 | 2 | 1 | 4 | 3 | 64 |
+| 360d | 2025-12-07 | 66 | 2 | 1 | 7 | 3 | 321 |
+| last720d | 2024-12-12 | 66 | 2 | 1 | 7 | 3 | 322 |
 
 ## Release assets
 
@@ -69,6 +69,14 @@ Total: **46,937** lines of code across **101** files in the top 5 languages.
 | [pikpaktui-x86_64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.68/pikpaktui-x86_64-windows.zip) | 4.8 MiB | `native/win/x64` |
 | [sha256sums.txt](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.68/sha256sums.txt) | 777 B | `other` |
 
+## Distribution status
+
+Reported by **2** distros on [repology.org](https://repology.org/project/pikpaktui). **1** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.0.56` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pikpaktui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pikpaktui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -78,4 +86,4 @@ Install metadata for pikpaktui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:24:05Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:24:21Z._
