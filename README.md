@@ -14,12 +14,12 @@ x install pikpaktui
 
 ## Code insight
 
-Total: **48,656** lines of code across **109** files in the top 5 languages.
+Total: **51,325** lines of code across **114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 47,357 | 471 | 2,776 | 98 |
-| Python | 838 | 6 | 95 | 4 |
+| Rust | 49,276 | 514 | 2,880 | 102 |
+| Python | 1,588 | 11 | 169 | 5 |
 | Sh | 283 | 28 | 61 | 3 |
 | Toml | 85 | 1 | 7 | 2 |
 | Svg | 70 | 4 | 4 | 2 |
@@ -32,8 +32,8 @@ Total: **48,656** lines of code across **109** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.0.69` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Latest**: `v0.0.71` (2026-12-10)
+- **Last commit**: 2026-12-10
 - **Assets in release**: 9
 
 ## Popularity
@@ -42,32 +42,32 @@ Total: **48,656** lines of code across **109** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 2 · **Open PRs**: 1 · **Closed issues**: 7 · **Open issues**: 3 · **Commits**: 329
+- **Releases**: 69 · **Merged PRs**: 2 · **Open PRs**: 1 · **Closed issues**: 7 · **Open issues**: 3 · **Commits**: 336
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 6 | 1 | 0 | 0 | 0 | 20 |
-| last60d | 2026-10-10 | 8 | 2 | 0 | 0 | 0 | 26 |
-| 90d | 2026-09-10 | 9 | 2 | 1 | 0 | 1 | 31 |
-| last180d | 2026-06-12 | 11 | 2 | 1 | 4 | 3 | 70 |
-| 360d | 2025-12-14 | 67 | 2 | 1 | 7 | 3 | 327 |
-| last720d | 2024-12-19 | 67 | 2 | 1 | 7 | 3 | 329 |
+| 30d | 2026-11-10 | 8 | 1 | 0 | 0 | 0 | 27 |
+| last60d | 2026-10-11 | 10 | 2 | 0 | 0 | 0 | 33 |
+| 90d | 2026-09-11 | 11 | 2 | 1 | 0 | 1 | 38 |
+| last180d | 2026-06-13 | 13 | 2 | 1 | 4 | 3 | 77 |
+| 360d | 2025-12-15 | 69 | 2 | 1 | 7 | 3 | 334 |
+| last720d | 2024-12-20 | 69 | 2 | 1 | 7 | 3 | 336 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [pikpaktui-aarch64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-aarch64-linux.tar.gz) | 4.5 MiB | `native/linux/arm64` |
-| [pikpaktui-aarch64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-aarch64-macos.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
-| [pikpaktui-aarch64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-aarch64-windows.zip) | 4.6 MiB | `native/win/arm64` |
-| [pikpaktui-android-arm64-v8a-api1.so](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-android-arm64-v8a-api1.so) | 4.7 MiB | `other` |
-| [pikpaktui-x86_64-freebsd.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-x86_64-freebsd.tar.gz) | 4.7 MiB | `native/linux/x64` |
-| [pikpaktui-x86_64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-x86_64-linux.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [pikpaktui-x86_64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-x86_64-macos.tar.gz) | 4.7 MiB | `native/darwin/x64` |
-| [pikpaktui-x86_64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/pikpaktui-x86_64-windows.zip) | 4.9 MiB | `native/win/x64` |
-| [sha256sums.txt](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.69/sha256sums.txt) | 777 B | `other` |
+| [pikpaktui-aarch64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-linux.tar.gz) | 4.5 MiB | `native/linux/arm64` |
+| [pikpaktui-aarch64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-macos.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [pikpaktui-aarch64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-windows.zip) | 4.6 MiB | `native/win/arm64` |
+| [pikpaktui-android-arm64-v8a-api1.so](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-android-arm64-v8a-api1.so) | 4.9 MiB | `other` |
+| [pikpaktui-x86_64-freebsd.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-freebsd.tar.gz) | 4.8 MiB | `native/linux/x64` |
+| [pikpaktui-x86_64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-linux.tar.gz) | 4.9 MiB | `native/linux/x64` |
+| [pikpaktui-x86_64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-macos.tar.gz) | 4.7 MiB | `native/darwin/x64` |
+| [pikpaktui-x86_64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-windows.zip) | 4.9 MiB | `native/win/x64` |
+| [sha256sums.txt](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/sha256sums.txt) | 777 B | `other` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for pikpaktui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:03:38Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T14:23:59Z._
