@@ -38,7 +38,7 @@ Total: **51,325** lines of code across **114** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 141 · **Forks**: 10 · **Open issues**: 10 · **Contributors**: 2
+- **Stars**: 140 · **Forks**: 10 · **Open issues**: 10 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **51,325** lines of code across **114** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 8 | 1 | 0 | 0 | 0 | 26 |
-| last60d | 2026-10-15 | 10 | 2 | 0 | 0 | 0 | 33 |
-| 90d | 2026-09-15 | 11 | 2 | 1 | 0 | 1 | 38 |
-| last180d | 2026-06-17 | 13 | 2 | 1 | 4 | 3 | 77 |
-| 360d | 2025-12-19 | 69 | 2 | 1 | 7 | 3 | 334 |
-| last720d | 2024-12-24 | 69 | 2 | 1 | 7 | 3 | 336 |
+| 30d | 2026-11-15 | 8 | 1 | 0 | 0 | 0 | 26 |
+| last60d | 2026-10-16 | 10 | 2 | 0 | 0 | 0 | 33 |
+| 90d | 2026-09-16 | 11 | 2 | 1 | 0 | 1 | 38 |
+| last180d | 2026-06-18 | 13 | 2 | 1 | 4 | 3 | 77 |
+| 360d | 2025-12-20 | 69 | 2 | 1 | 7 | 3 | 334 |
+| last720d | 2024-12-25 | 69 | 2 | 1 | 7 | 3 | 336 |
 
 ## Release assets
 
@@ -69,14 +69,6 @@ Total: **51,325** lines of code across **114** files in the top 5 languages.
 | [pikpaktui-x86_64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-windows.zip) | 4.9 MiB | `native/win/x64` |
 | [sha256sums.txt](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/sha256sums.txt) | 777 B | `other` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/pikpaktui). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.0.69` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for pikpaktui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pikpaktui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +78,4 @@ Install metadata for pikpaktui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:59:04Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:37:52Z._
