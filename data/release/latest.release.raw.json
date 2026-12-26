@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4711870,
       "digest": "sha256:f27d44e109ed31cda6660c3464d88d6e323f17a5afa46b5b744917333fb75131",
-      "download_count": 36,
+      "download_count": 37,
       "created_at": "2026-12-10T09:02:39Z",
       "updated_at": "2026-12-10T09:02:40Z",
       "browser_download_url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-macos.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4821790,
       "digest": "sha256:be94e269b70d62f608ed6c8cfc93f0ad2df0aee5c534b7687c33ed963e8383b5",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-10T09:02:39Z",
       "updated_at": "2026-12-10T09:02:39Z",
       "browser_download_url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-windows.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 5120872,
       "digest": "sha256:b0753935d399c556395b0dcdec059955020cd43a03a8578ba59b9185a16ed6b6",
-      "download_count": 24,
+      "download_count": 25,
       "created_at": "2026-12-10T09:02:39Z",
       "updated_at": "2026-12-10T09:02:39Z",
       "browser_download_url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-android-arm64-v8a-api1.so"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5100148,
       "digest": "sha256:ea05c2ac0ae34de166686cab6a962c389290b87373a5fbe19be63edb7ff7a6b0",
-      "download_count": 115,
+      "download_count": 120,
       "created_at": "2026-12-10T09:02:39Z",
       "updated_at": "2026-12-10T09:02:40Z",
       "browser_download_url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-linux.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5097671,
       "digest": "sha256:1ccb0ffa6ad2088b63cffc4dbaa5352854a8bd95adfa5ed44a1de995ad3a1a7e",
-      "download_count": 55,
+      "download_count": 57,
       "created_at": "2026-12-10T09:02:39Z",
       "updated_at": "2026-12-10T09:02:40Z",
       "browser_download_url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-windows.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 777,
       "digest": "sha256:435ac1d2db36796e5e9c62cfc34e1b7638fe2faf12529236c69e3909ef65dd48",
-      "download_count": 68,
+      "download_count": 69,
       "created_at": "2026-12-10T09:02:39Z",
       "updated_at": "2026-12-10T09:02:39Z",
       "browser_download_url": "https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/sha256sums.txt"
