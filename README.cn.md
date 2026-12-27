@@ -14,14 +14,14 @@ x install pikpaktui
 
 ## 代码洞察
 
-合计: **51,325** 行代码（覆盖前 5 种语言、共 **114** 个文件）。
+合计: **52,634** 行代码（覆盖前 5 种语言、共 **118** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 49,276 | 514 | 2,880 | 102 |
+| Rust | 50,583 | 542 | 2,920 | 106 |
 | Python | 1,588 | 11 | 169 | 5 |
 | Sh | 283 | 28 | 61 | 3 |
-| Toml | 85 | 1 | 7 | 2 |
+| Toml | 87 | 1 | 7 | 2 |
 | Svg | 70 | 4 | 4 | 2 |
 
 ## 源代码
@@ -32,8 +32,8 @@ x install pikpaktui
 
 ## 发布
 
-- **最新版本**: `v0.0.71` (2026-12-10)
-- **最近提交**: 2026-12-10
+- **最新版本**: `v0.0.72` (2026-12-26)
+- **最近提交**: 2026-12-26
 - **Release 含资产**: 9 个
 
 ## 流行度
@@ -42,32 +42,32 @@ x install pikpaktui
 
 ## 累计统计
 
-- **发布数**: 69 · **已合并 PR**: 2 · **开放 PR**: 1 · **已关闭 issue**: 7 · **开放 issue**: 3 · **提交数**: 336
+- **发布数**: 70 · **已合并 PR**: 2 · **开放 PR**: 1 · **已关闭 issue**: 7 · **开放 issue**: 3 · **提交数**: 339
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 3 | 0 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-27 | 8 | 1 | 0 | 0 | 0 | 27 |
-| 90d | 2026-09-27 | 11 | 2 | 1 | 0 | 0 | 38 |
-| last180d | 2026-06-29 | 13 | 2 | 1 | 4 | 3 | 77 |
-| 360d | 2025-12-31 | 69 | 2 | 1 | 7 | 3 | 334 |
-| last720d | 2025-01-05 | 69 | 2 | 1 | 7 | 3 | 336 |
+| 30d | 2026-11-27 | 4 | 0 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-28 | 9 | 1 | 0 | 0 | 0 | 30 |
+| 90d | 2026-09-28 | 12 | 2 | 1 | 0 | 0 | 41 |
+| last180d | 2026-06-30 | 14 | 2 | 1 | 4 | 3 | 56 |
+| 360d | 2026-01-01 | 70 | 2 | 1 | 7 | 3 | 337 |
+| last720d | 2025-01-06 | 70 | 2 | 1 | 7 | 3 | 339 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [pikpaktui-aarch64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-linux.tar.gz) | 4.5 MiB | `native/linux/arm64` |
-| [pikpaktui-aarch64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-macos.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
-| [pikpaktui-aarch64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-aarch64-windows.zip) | 4.6 MiB | `native/win/arm64` |
-| [pikpaktui-android-arm64-v8a-api1.so](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-android-arm64-v8a-api1.so) | 4.9 MiB | `other` |
-| [pikpaktui-x86_64-freebsd.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-freebsd.tar.gz) | 4.8 MiB | `native/linux/x64` |
-| [pikpaktui-x86_64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-linux.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [pikpaktui-x86_64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-macos.tar.gz) | 4.7 MiB | `native/darwin/x64` |
-| [pikpaktui-x86_64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/pikpaktui-x86_64-windows.zip) | 4.9 MiB | `native/win/x64` |
-| [sha256sums.txt](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.71/sha256sums.txt) | 777 B | `other` |
+| [pikpaktui-aarch64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-aarch64-linux.tar.gz) | 4.5 MiB | `native/linux/arm64` |
+| [pikpaktui-aarch64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-aarch64-macos.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [pikpaktui-aarch64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-aarch64-windows.zip) | 4.6 MiB | `native/win/arm64` |
+| [pikpaktui-android-arm64-v8a-api1.so](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-android-arm64-v8a-api1.so) | 4.9 MiB | `other` |
+| [pikpaktui-x86_64-freebsd.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-x86_64-freebsd.tar.gz) | 4.7 MiB | `native/linux/x64` |
+| [pikpaktui-x86_64-linux.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-x86_64-linux.tar.gz) | 4.9 MiB | `native/linux/x64` |
+| [pikpaktui-x86_64-macos.tar.gz](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-x86_64-macos.tar.gz) | 4.7 MiB | `native/darwin/x64` |
+| [pikpaktui-x86_64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-x86_64-windows.zip) | 4.9 MiB | `native/win/x64` |
+| [sha256sums.txt](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/sha256sums.txt) | 777 B | `other` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ pikpaktui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T05:39:00Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:29:31Z._
