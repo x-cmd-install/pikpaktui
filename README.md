@@ -48,12 +48,12 @@ Total: **52,634** lines of code across **118** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 4 | 0 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-31 | 9 | 1 | 0 | 0 | 0 | 30 |
-| 90d | 2026-10-01 | 12 | 2 | 0 | 0 | 0 | 41 |
-| last180d | 2026-07-03 | 14 | 2 | 1 | 4 | 3 | 56 |
-| 360d | 2026-01-04 | 70 | 2 | 1 | 7 | 3 | 337 |
-| last720d | 2025-01-09 | 70 | 2 | 1 | 7 | 3 | 339 |
+| 30d | 2026-12-01 | 4 | 0 | 0 | 0 | 0 | 11 |
+| last60d | 2026-11-01 | 9 | 1 | 0 | 0 | 0 | 30 |
+| 90d | 2026-10-02 | 12 | 2 | 0 | 0 | 0 | 41 |
+| last180d | 2026-07-04 | 14 | 2 | 1 | 4 | 3 | 56 |
+| 360d | 2026-01-05 | 70 | 2 | 1 | 7 | 3 | 337 |
+| last720d | 2025-01-10 | 70 | 2 | 1 | 7 | 3 | 339 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for pikpaktui lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:02:52Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:01:16Z._
