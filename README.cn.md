@@ -48,12 +48,12 @@ x install pikpaktui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 4 | 0 | 0 | 0 | 0 | 11 |
-| last60d | 2026-11-01 | 9 | 1 | 0 | 0 | 0 | 30 |
-| 90d | 2026-10-02 | 12 | 2 | 0 | 0 | 0 | 41 |
-| last180d | 2026-07-04 | 14 | 2 | 1 | 4 | 3 | 56 |
-| 360d | 2026-01-05 | 70 | 2 | 1 | 7 | 3 | 337 |
-| last720d | 2025-01-10 | 70 | 2 | 1 | 7 | 3 | 339 |
+| 30d | 2026-12-02 | 4 | 0 | 0 | 0 | 0 | 11 |
+| last60d | 2026-11-02 | 9 | 1 | 0 | 0 | 0 | 30 |
+| 90d | 2026-10-03 | 12 | 2 | 0 | 0 | 0 | 41 |
+| last180d | 2026-07-05 | 14 | 2 | 1 | 4 | 3 | 56 |
+| 360d | 2026-01-06 | 70 | 2 | 1 | 7 | 3 | 337 |
+| last720d | 2025-01-11 | 70 | 2 | 1 | 7 | 3 | 339 |
 
 ## Release 资产
 
@@ -69,6 +69,14 @@ x install pikpaktui
 | [pikpaktui-x86_64-windows.zip](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/pikpaktui-x86_64-windows.zip) | 4.9 MiB | `native/win/x64` |
 | [sha256sums.txt](https://github.com/Bengerthelorf/pikpaktui/releases/download/v0.0.72/sha256sums.txt) | 777 B | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pikpaktui) 上共有 **4** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.0.71` | ⚠️ outdated |
+
 ## 改进这些数据
 
 pikpaktui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pikpaktui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -78,4 +86,4 @@ pikpaktui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:01:18Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:31:32Z._
